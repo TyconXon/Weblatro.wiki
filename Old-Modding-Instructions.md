@@ -8,7 +8,9 @@ But off the top of my head, here's a tutorial on how to create your very own jok
 4. Add your own entry by copying another joker and renaming the object's entry name.
 5. Edit the properties to your liking
 6. Change the id property to whatever you put at the end of the image's filename
-7. Edit the functions to how you want the joker to work. I recommend taking a look at the other jokers to get a feel on how they usually work.
+7. Edit the functions to how you want the joker to work. 
+
+I recommend taking a look at the other jokers to get a feel on how they usually work.
 Here is a breakdown of the arguments:
 * givenInformation.handType.hand = The plaintext name of the hand played. 
 * givenInformation.handType.scoringCards = An array of the cards that are relevant to the hand played.
@@ -21,6 +23,7 @@ When you return in a joker's function, you should be returning a modified versio
 
 Breakdown of hooks: the "hooks" array should contain objects which contain an "in" string property and an "out" array property.
 The "in" string should be the name of your joker's function. This string is checked for to see if the joker should be executed on certain specific steps of the game.
+
 Currently, "in" hooks only check for "afterCardsScoreHook" and "beforeScoreHook".
 The "out" array is filled with strings that define which properties are going to be modified and returned. This is checked when the game is finding jokers that modify chips or mult, mostly. The strings can be any of the properties that givenInformation contains, but it's currently only checked for "currentMultiplier" and "currentChips", I believe.
 
