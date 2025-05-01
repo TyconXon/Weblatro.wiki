@@ -34,6 +34,7 @@ Important properties:
 * card.suit
 * card.enhancement
 * card.el[1] (  returns the DOM element of the card :)   )
+
 And if you want, you can just make a special type joker that doesn't have any functions, like Splash and Four Fingers. These are checked for directly in the code, and you can make your own too, but be warned that since these jokers are dependent on modifying the "Balatro.js" file, it won't be easily transferable to later updates as that requires merging the code. These are easy to make, just check the player's jokers specifically for a joker in relevant functions and act upon it.
 See the function "detectPokerHand"'s "flushStraightMinimum" variable in "Balatro.js" for an example.
 
