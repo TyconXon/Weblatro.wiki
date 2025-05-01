@@ -1,4 +1,3 @@
-# How to make your own card tileset
 This describes how to customize the cards to have your own personalized look!
 
 1. Open the img folder
